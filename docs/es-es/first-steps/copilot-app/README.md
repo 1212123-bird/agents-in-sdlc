@@ -1,41 +1,41 @@
 ---
 title: "Recorrido por la aplicación GitHub Copilot"
-description: "Realiza un recorrido guiado por la aplicación GitHub Copilot creando y entregando un Space Quiz."
+description: "Haz un recorrido guiado por la aplicación GitHub Copilot mientras creas y publicas un Space Quiz."
 slug: es-es/first-steps/copilot-app
 authors:
   - jamesmontemagno
 lastUpdated: 2026-10-12
 ---
 
-Realiza un recorrido práctico por la aplicación GitHub Copilot, pensado para principiantes. Crearás un Space Quiz lleno de color desde una carpeta vacía y recorrerás todo el ciclo de desarrollo, desde el primer prompt hasta una solicitud de incorporación de cambios revisada y un sitio publicado en GitHub Pages.
+Haz un recorrido práctico y accesible para principiantes por la aplicación GitHub Copilot. Crearás un Space Quiz lleno de color desde una carpeta vacía y completarás todo el ciclo de desarrollo, desde el primer prompt hasta una solicitud de incorporación de cambios revisada y un sitio activo en GitHub Pages.
 
-El taller dura aproximadamente entre 60 y 90 minutos. El proyecto utiliza un único archivo HTML sin dependencias de ejecución, así que puedes centrarte en aprender a usar la aplicación y sus flujos de trabajo con agentes.
+El taller dura aproximadamente entre 60 y 90 minutos. El proyecto utiliza un único archivo HTML sin dependencias de runtime, para que puedas centrarte en aprender a usar la aplicación y sus flujos de trabajo con agentes.
 
 > [!NOTE]
-> Este taller fue creado por [James Montemagno][james] y adaptado de [Primeros pasos con GitHub Copilot][source-lab]. El contenido original está disponible bajo la [licencia MIT][source-license].
+> Este taller fue creado por [James Montemagno][james] y adaptado de [First Steps with GitHub Copilot][source-lab]. El contenido original está disponible bajo la [licencia MIT][source-license].
 
 ## Lecciones
 
 | Lección | Tema | Qué harás |
 | ------ | ----- | ---------------- |
-| [0. Requisitos previos y configuración][lesson-0] | Configuración | Comprueba los requisitos previos, instala la aplicación, elige un modelo y explora el área de trabajo |
-| [1. Crear el área de trabajo][lesson-1] | Creación | Inicia una sesión Interactive en una carpeta local vacía |
-| [2. Crear y perfeccionar][lesson-2] | Creación | Crea el cuestionario y perfecciónalo en el explorador integrado |
-| [3. Inspeccionar y probar][lesson-3] | Contexto y pruebas | Revisa los detalles del proyecto y del uso y, después, ejecuta una prueba de humo en el explorador |
-| [4. Recoger las instrucciones del proyecto][lesson-4] | Instrucciones | Genera y adapta las instrucciones del agente con `/init` |
-| [5. Publicar el proyecto][lesson-5] | Publicación | Crea un repositorio público de GitHub a partir del proyecto local |
-| [6. Trabajar con incidencias y sesiones][lesson-6] | Implementación | Crea un backlog, implementa una incidencia en un árbol de trabajo aislado y revisa las diferencias |
-| [7. Planificar antes de editar][lesson-7] | Planificación | Utiliza el modo Plan para acordar un enfoque para una segunda incidencia |
-| [8. Completar el ciclo de revisión][lesson-8] | Revisión | Abre una solicitud de incorporación de cambios, atiende los comentarios de revisión de Copilot y utiliza Agent Merge |
-| [9. Automatizar la clasificación de incidencias][lesson-9] | Automatización | Programa y ejecuta una automatización semanal de clasificación de incidencias |
-| [10. Continuar una sesión de forma remota][lesson-10] | Acceso remoto (opcional) | Sigue una sesión local en curso desde la web o el móvil con `/remote` |
-| [11. Explorar un Canvas][lesson-11] | Canvas | Empieza a trabajar desde un Canvas de Repository Issues Kanban |
-| [12. Publicar el sitio con GitHub Pages][lesson-12] | Publicación | Revisa y combina un flujo de trabajo de Pages y comprueba el sitio publicado |
-| [13. Repaso y pasos siguientes][lesson-13] | Repaso | Repasa el flujo de trabajo y sigue aprendiendo |
+| [0. Requisitos previos y configuración][lesson-0] | Configuración | Comprueba los requisitos previos, instala la aplicación, elige un modelo y explora el espacio de trabajo |
+| [1. Crear el espacio de trabajo][lesson-1] | Crear | Inicia una sesión Interactive en una carpeta local vacía |
+| [2. Crear y perfeccionar][lesson-2] | Crear | Crea el cuestionario y perfecciónalo en el navegador integrado |
+| [3. Inspeccionar y probar][lesson-3] | Contexto y pruebas | Revisa los detalles del proyecto y del uso; después, ejecuta una prueba rápida en el navegador |
+| [4. Preparar las instrucciones del proyecto][lesson-4] | Instrucciones | Genera y adapta las instrucciones del agente con `/init` |
+| [5. Publicar el proyecto][lesson-5] | Publicar | Crea un repositorio público de GitHub a partir del proyecto local |
+| [6. Trabajar con incidencias y sesiones][lesson-6] | Implementar | Crea un backlog, implementa una incidencia en un worktree aislado y revisa las diferencias |
+| [7. Planificar antes de editar][lesson-7] | Planificación | Usa el modo Plan para acordar cómo abordar una segunda incidencia |
+| [8. Completar el ciclo de revisión][lesson-8] | Revisión | Abre una solicitud de incorporación de cambios, responde a los comentarios de revisión de Copilot y usa Agent Merge |
+| [9. Automatizar la clasificación de incidencias][lesson-9] | Automatización | Programa y ejecuta una automatización semanal para clasificar incidencias |
+| [10. Continuar una sesión de forma remota][lesson-10] | Remoto (opcional) | Sigue desde la web o el móvil una sesión local en curso con `/remote` |
+| [11. Explorar un Canvas][lesson-11] | Canvas | Empieza a trabajar desde un Canvas Kanban de incidencias del repositorio |
+| [12. Implementar con GitHub Pages][lesson-12] | Implementación | Revisa y combina un flujo de trabajo de Pages; después, verifica el sitio activo |
+| [13. Repaso y pasos siguientes][lesson-13] | Revisión | Repasa el flujo de trabajo y continúa aprendiendo |
 
-## Primeros pasos
+## Empezar
 
-[Empieza con la lección 0: Requisitos previos y configuración][lesson-0].
+[Empieza por la Lección 0: Requisitos previos y configuración][lesson-0].
 
 [james]: https://github.com/jamesmontemagno
 [source-lab]: https://github.com/jamesmontemagno/first-steps-with-github-copilot
